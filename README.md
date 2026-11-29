@@ -7,7 +7,7 @@ Live dashboard: **[proxy.syndrid.com](https://proxy.syndrid.com/)**.
 
 | Metric | Count |
 | --- | ---: |
-| Alive now | 2,768 |
+| Alive now | 2,769 |
 | Gold now | 1,359 |
 | Unique discovered | 2,516,050 |
 | Ever alive | 164,043 |
