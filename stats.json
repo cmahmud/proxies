@@ -6,9 +6,9 @@
   "ever_gold": 8955,
   "dead_now": 2518110,
   "never_alive": 2356298,
-  "checked": 2520540,
-  "successes": 8845786,
-  "failures": 35114594,
+  "checked": 2520543,
+  "successes": 8845802,
+  "failures": 35115619,
   "protocols": {
     "http": 672362,
     "https": 640473,
@@ -21,20 +21,20 @@
     "socks4": 657,
     "socks5": 361
   },
-  "avg_latency_ms": 2042,
-  "fresh_alive": 2412,
+  "avg_latency_ms": 2039,
+  "fresh_alive": 2206,
   "gold_protocols": {
     "http": 221,
     "https": 586,
     "socks4": 192,
     "socks5": 174
   },
-  "validation_attempts": 43960267,
-  "queue": 6108,
-  "urgent_queue": 0,
-  "discovery_queue": 6108,
-  "confirming": 0,
-  "transient_recoveries": 925310,
+  "validation_attempts": 43961326,
+  "queue": 5797,
+  "urgent_queue": 458,
+  "discovery_queue": 5339,
+  "confirming": 1,
+  "transient_recoveries": 925311,
   "confirmed_losses": 1578241,
   "in_flight": 120,
   "workers": 120,
@@ -48,7 +48,7 @@
   "source_errors": 10,
   "sources_due": 9,
   "last_harvest": "2026-11-29T21:15:43Z",
-  "last_export": "2026-11-29T21:18:21Z",
+  "last_export": "2026-11-29T21:18:53Z",
   "last_git_push": "0001-01-01T00:00:00Z",
   "last_archive": "2026-11-29T18:25:20Z",
   "last_cycle_end": "0001-01-01T00:00:00Z",
@@ -58,16 +58,16 @@
   "survival_quality": [
     {
       "minutes": 5,
-      "samples": 1856577,
+      "samples": 1856583,
       "mature": true,
-      "survived": 982843,
+      "survived": 982849,
       "rate_pct": 52.9
     },
     {
       "minutes": 15,
-      "samples": 1856577,
+      "samples": 1856583,
       "mature": true,
-      "survived": 982809,
+      "survived": 982815,
       "rate_pct": 52.9
     },
     {
