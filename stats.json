@@ -1,14 +1,14 @@
 {
   "total": 2569518,
-  "alive": 2003,
+  "alive": 2002,
   "gold": 1199,
   "ever_alive": 170627,
   "ever_gold": 9467,
-  "dead_now": 2567515,
+  "dead_now": 2567516,
   "never_alive": 2398891,
   "checked": 2569508,
   "successes": 30920,
-  "failures": 139108,
+  "failures": 139111,
   "protocols": {
     "http": 685811,
     "https": 654114,
@@ -17,24 +17,24 @@
   },
   "alive_protocols": {
     "http": 525,
-    "https": 973,
+    "https": 972,
     "socks4": 258,
     "socks5": 247
   },
-  "avg_latency_ms": 1702,
-  "fresh_alive": 1979,
+  "avg_latency_ms": 1700,
+  "fresh_alive": 1978,
   "gold_protocols": {
     "http": 308,
     "https": 561,
     "socks4": 165,
     "socks5": 165
   },
-  "validation_attempts": 169886,
-  "queue": 4677,
+  "validation_attempts": 170030,
+  "queue": 4675,
   "urgent_queue": 0,
-  "discovery_queue": 4677,
-  "confirming": 22,
-  "transient_recoveries": 1797,
+  "discovery_queue": 4675,
+  "confirming": 0,
+  "transient_recoveries": 1801,
   "confirmed_losses": 4241,
   "in_flight": 120,
   "workers": 120,
@@ -58,21 +58,21 @@
   "survival_quality": [
     {
       "minutes": 5,
-      "samples": 2069441,
+      "samples": 2069442,
       "mature": true,
       "survived": 1090804,
       "rate_pct": 52.7
     },
     {
       "minutes": 15,
-      "samples": 2069441,
+      "samples": 2069442,
       "mature": true,
       "survived": 1090770,
       "rate_pct": 52.7
     },
     {
       "minutes": 60,
-      "samples": 2069193,
+      "samples": 2069194,
       "mature": true,
       "survived": 328163,
       "rate_pct": 15.9
@@ -5371,12 +5371,12 @@
       "new_candidates": 6,
       "novel_seen": 24349,
       "novel_confirmed": 14941,
-      "novel_alive": 70,
+      "novel_alive": 69,
       "novel_survived_15m": 9140,
       "verified_yield_pct": 61.36186291018112,
-      "known_alive": 778,
+      "known_alive": 777,
       "fetches": 14,
-      "yield_pct": 2.2825959394437274,
+      "yield_pct": 2.2796620115009976,
       "duration_ms": 71,
       "refresh_seconds": 600,
       "next_fetch": "2026-12-06T18:13:01.924322232Z"
