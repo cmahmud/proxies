@@ -1,14 +1,14 @@
 {
   "total": 2583429,
   "alive": 1833,
-  "gold": 1070,
+  "gold": 1066,
   "ever_alive": 171886,
-  "ever_gold": 9626,
+  "ever_gold": 9627,
   "dead_now": 2581596,
   "never_alive": 2411543,
-  "checked": 2583340,
-  "successes": 405129,
-  "failures": 1237433,
+  "checked": 2583341,
+  "successes": 405499,
+  "failures": 1237568,
   "protocols": {
     "http": 690723,
     "https": 657725,
@@ -21,20 +21,20 @@
     "socks4": 340,
     "socks5": 256
   },
-  "avg_latency_ms": 1634,
-  "fresh_alive": 1422,
+  "avg_latency_ms": 1630,
+  "fresh_alive": 1758,
   "gold_protocols": {
     "http": 115,
-    "https": 626,
-    "socks4": 153,
-    "socks5": 176
+    "https": 629,
+    "socks4": 151,
+    "socks5": 171
   },
-  "validation_attempts": 1642561,
-  "queue": 4166,
-  "urgent_queue": 0,
-  "discovery_queue": 4166,
-  "confirming": 0,
-  "transient_recoveries": 27761,
+  "validation_attempts": 1643022,
+  "queue": 4374,
+  "urgent_queue": 62,
+  "discovery_queue": 4312,
+  "confirming": 11,
+  "transient_recoveries": 27766,
   "confirmed_losses": 46205,
   "in_flight": 120,
   "workers": 120,
@@ -46,9 +46,9 @@
   "sources_fetched_this_harvest": 116,
   "source_feeds": 334,
   "source_errors": 17,
-  "sources_due": 16,
+  "sources_due": 51,
   "last_harvest": "2026-12-08T23:47:55Z",
-  "last_export": "2026-12-08T23:56:49Z",
+  "last_export": "2026-12-08T23:57:41Z",
   "last_git_push": "0001-01-01T00:00:00Z",
   "last_archive": "2026-12-08T19:36:50Z",
   "last_cycle_end": "0001-01-01T00:00:00Z",
@@ -58,23 +58,23 @@
   "survival_quality": [
     {
       "minutes": 5,
-      "samples": 2111218,
+      "samples": 2111219,
       "mature": true,
-      "survived": 1113180,
+      "survived": 1113181,
       "rate_pct": 52.7
     },
     {
       "minutes": 15,
-      "samples": 2111218,
+      "samples": 2111219,
       "mature": true,
-      "survived": 1113146,
+      "survived": 1113147,
       "rate_pct": 52.7
     },
     {
       "minutes": 60,
-      "samples": 2110992,
+      "samples": 2110995,
       "mature": true,
-      "survived": 336985,
+      "survived": 336988,
       "rate_pct": 16
     }
   ],
