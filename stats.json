@@ -8,7 +8,7 @@
   "never_alive": 2410336,
   "checked": 2582087,
   "successes": 369042,
-  "failures": 1086469,
+  "failures": 1086471,
   "protocols": {
     "http": 690238,
     "https": 657374,
@@ -21,7 +21,7 @@
     "socks4": 298,
     "socks5": 230
   },
-  "avg_latency_ms": 1902,
+  "avg_latency_ms": 1901,
   "fresh_alive": 1663,
   "gold_protocols": {
     "http": 86,
@@ -29,12 +29,12 @@
     "socks4": 161,
     "socks5": 161
   },
-  "validation_attempts": 1455336,
-  "queue": 4347,
-  "urgent_queue": 28,
+  "validation_attempts": 1455512,
+  "queue": 4346,
+  "urgent_queue": 27,
   "discovery_queue": 4319,
-  "confirming": 42,
-  "transient_recoveries": 25663,
+  "confirming": 0,
+  "transient_recoveries": 25679,
   "confirmed_losses": 42307,
   "in_flight": 120,
   "workers": 120,
