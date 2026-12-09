@@ -8,7 +8,7 @@
   "never_alive": 2414947,
   "checked": 2587213,
   "successes": 503105,
-  "failures": 1724340,
+  "failures": 1724342,
   "protocols": {
     "http": 691897,
     "https": 658793,
@@ -21,20 +21,20 @@
     "socks4": 325,
     "socks5": 250
   },
-  "avg_latency_ms": 1858,
-  "fresh_alive": 1690,
+  "avg_latency_ms": 1859,
+  "fresh_alive": 1686,
   "gold_protocols": {
     "http": 85,
     "https": 559,
     "socks4": 165,
     "socks5": 166
   },
-  "validation_attempts": 2227322,
-  "queue": 5953,
+  "validation_attempts": 2227446,
+  "queue": 5952,
   "urgent_queue": 0,
-  "discovery_queue": 5953,
-  "confirming": 18,
-  "transient_recoveries": 33832,
+  "discovery_queue": 5952,
+  "confirming": 0,
+  "transient_recoveries": 33849,
   "confirmed_losses": 57536,
   "in_flight": 120,
   "workers": 120,
@@ -58,16 +58,16 @@
   "survival_quality": [
     {
       "minutes": 5,
-      "samples": 2122507,
+      "samples": 2122508,
       "mature": true,
-      "survived": 1118676,
+      "survived": 1118677,
       "rate_pct": 52.7
     },
     {
       "minutes": 15,
-      "samples": 2122507,
+      "samples": 2122508,
       "mature": true,
-      "survived": 1118642,
+      "survived": 1118643,
       "rate_pct": 52.7
     },
     {
