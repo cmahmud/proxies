@@ -1,14 +1,14 @@
 {
   "total": 2586288,
   "alive": 1770,
-  "gold": 948,
+  "gold": 941,
   "ever_alive": 172257,
   "ever_gold": 9651,
   "dead_now": 2584518,
   "never_alive": 2414031,
   "checked": 2586285,
-  "successes": 479816,
-  "failures": 1636775,
+  "successes": 480146,
+  "failures": 1636884,
   "protocols": {
     "http": 691579,
     "https": 658484,
@@ -21,20 +21,20 @@
     "socks4": 297,
     "socks5": 246
   },
-  "avg_latency_ms": 1834,
-  "fresh_alive": 1400,
+  "avg_latency_ms": 1842,
+  "fresh_alive": 1678,
   "gold_protocols": {
-    "http": 91,
-    "https": 551,
+    "http": 92,
+    "https": 545,
     "socks4": 153,
-    "socks5": 153
+    "socks5": 151
   },
-  "validation_attempts": 2116583,
-  "queue": 4146,
-  "urgent_queue": 0,
-  "discovery_queue": 4146,
-  "confirming": 0,
-  "transient_recoveries": 32480,
+  "validation_attempts": 2116886,
+  "queue": 4390,
+  "urgent_queue": 72,
+  "discovery_queue": 4318,
+  "confirming": 9,
+  "transient_recoveries": 32482,
   "confirmed_losses": 55413,
   "in_flight": 120,
   "workers": 120,
@@ -48,7 +48,7 @@
   "source_errors": 17,
   "sources_due": 129,
   "last_harvest": "2026-12-09T11:02:55Z",
-  "last_export": "2026-12-09T11:16:57Z",
+  "last_export": "2026-12-09T11:17:44Z",
   "last_git_push": "0001-01-01T00:00:00Z",
   "last_archive": "2026-12-09T07:37:26Z",
   "last_cycle_end": "0001-01-01T00:00:00Z",
@@ -58,23 +58,23 @@
   "survival_quality": [
     {
       "minutes": 5,
-      "samples": 2120324,
+      "samples": 2120325,
       "mature": true,
-      "survived": 1117536,
+      "survived": 1117537,
       "rate_pct": 52.7
     },
     {
       "minutes": 15,
-      "samples": 2120324,
+      "samples": 2120325,
       "mature": true,
-      "survived": 1117502,
+      "survived": 1117503,
       "rate_pct": 52.7
     },
     {
       "minutes": 60,
-      "samples": 2120139,
+      "samples": 2120146,
       "mature": true,
-      "survived": 338493,
+      "survived": 338500,
       "rate_pct": 16
     }
   ],
@@ -837,7 +837,7 @@
       "novel_seen": 3002,
       "novel_confirmed": 3,
       "novel_alive": 1,
-      "novel_survived_15m": 2,
+      "novel_survived_15m": 3,
       "verified_yield_pct": 0.09993337774816789,
       "known_alive": 127,
       "fetches": 62,
