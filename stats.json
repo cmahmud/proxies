@@ -1,14 +1,14 @@
 {
   "total": 2590126,
   "alive": 2443,
-  "gold": 1018,
+  "gold": 1019,
   "ever_alive": 172953,
   "ever_gold": 9665,
   "dead_now": 2587683,
   "never_alive": 2417173,
   "checked": 2590052,
-  "successes": 578488,
-  "failures": 1973486,
+  "successes": 578490,
+  "failures": 1973502,
   "protocols": {
     "http": 692860,
     "https": 659623,
@@ -21,20 +21,20 @@
     "socks4": 364,
     "socks5": 281
   },
-  "avg_latency_ms": 1870,
-  "fresh_alive": 2336,
+  "avg_latency_ms": 1868,
+  "fresh_alive": 2348,
   "gold_protocols": {
     "http": 94,
     "https": 585,
     "socks4": 170,
-    "socks5": 169
+    "socks5": 170
   },
-  "validation_attempts": 2551811,
-  "queue": 6288,
-  "urgent_queue": 47,
-  "discovery_queue": 6241,
-  "confirming": 5,
-  "transient_recoveries": 38611,
+  "validation_attempts": 2551992,
+  "queue": 6276,
+  "urgent_queue": 43,
+  "discovery_queue": 6233,
+  "confirming": 0,
+  "transient_recoveries": 38635,
   "confirmed_losses": 66004,
   "in_flight": 120,
   "workers": 120,
@@ -58,16 +58,16 @@
   "survival_quality": [
     {
       "minutes": 5,
-      "samples": 2131454,
+      "samples": 2131459,
       "mature": true,
-      "survived": 1123967,
+      "survived": 1123972,
       "rate_pct": 52.7
     },
     {
       "minutes": 15,
-      "samples": 2131454,
+      "samples": 2131459,
       "mature": true,
-      "survived": 1123933,
+      "survived": 1123938,
       "rate_pct": 52.7
     },
     {
@@ -3670,7 +3670,7 @@
       "novel_seen": 3958,
       "novel_confirmed": 3266,
       "novel_alive": 235,
-      "novel_survived_15m": 3028,
+      "novel_survived_15m": 3033,
       "verified_yield_pct": 82.51642243557352,
       "known_alive": 387,
       "fetches": 131,
