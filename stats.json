@@ -1,14 +1,14 @@
 {
   "total": 2601834,
   "alive": 7082,
-  "gold": 1086,
+  "gold": 1088,
   "ever_alive": 179514,
   "ever_gold": 9841,
   "dead_now": 2594752,
   "never_alive": 2422320,
   "checked": 2601199,
-  "successes": 821315,
-  "failures": 2855006,
+  "successes": 821582,
+  "failures": 2855166,
   "protocols": {
     "http": 695300,
     "https": 666865,
@@ -21,20 +21,20 @@
     "socks4": 383,
     "socks5": 269
   },
-  "avg_latency_ms": 1385,
-  "fresh_alive": 5973,
+  "avg_latency_ms": 1382,
+  "fresh_alive": 5861,
   "gold_protocols": {
     "http": 113,
-    "https": 630,
+    "https": 631,
     "socks4": 170,
-    "socks5": 173
+    "socks5": 174
   },
-  "validation_attempts": 3676318,
-  "queue": 5161,
-  "urgent_queue": 1245,
-  "discovery_queue": 3916,
-  "confirming": 1,
-  "transient_recoveries": 51789,
+  "validation_attempts": 3676743,
+  "queue": 4740,
+  "urgent_queue": 975,
+  "discovery_queue": 3765,
+  "confirming": 2,
+  "transient_recoveries": 51791,
   "confirmed_losses": 96879,
   "in_flight": 120,
   "workers": 120,
@@ -48,7 +48,7 @@
   "source_errors": 17,
   "sources_due": 75,
   "last_harvest": "2026-12-11T01:32:56Z",
-  "last_export": "2026-12-11T01:44:02Z",
+  "last_export": "2026-12-11T01:44:28Z",
   "last_git_push": "0001-01-01T00:00:00Z",
   "last_archive": "2026-12-11T01:39:31Z",
   "last_cycle_end": "0001-01-01T00:00:00Z",
@@ -58,16 +58,16 @@
   "survival_quality": [
     {
       "minutes": 5,
-      "samples": 2166404,
+      "samples": 2166413,
       "mature": true,
-      "survived": 1147034,
+      "survived": 1147043,
       "rate_pct": 52.9
     },
     {
       "minutes": 15,
-      "samples": 2166403,
+      "samples": 2166412,
       "mature": true,
-      "survived": 1146999,
+      "survived": 1147008,
       "rate_pct": 52.9
     },
     {
@@ -5385,7 +5385,7 @@
       "novel_seen": 32664,
       "novel_confirmed": 21846,
       "novel_alive": 4967,
-      "novel_survived_15m": 15394,
+      "novel_survived_15m": 15403,
       "verified_yield_pct": 66.88096987509185,
       "known_alive": 5808,
       "fetches": 428,
