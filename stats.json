@@ -1,14 +1,14 @@
 {
   "total": 2623835,
-  "alive": 18526,
-  "gold": 1193,
+  "alive": 18527,
+  "gold": 1160,
   "ever_alive": 197259,
   "ever_gold": 11055,
-  "dead_now": 2605309,
+  "dead_now": 2605308,
   "never_alive": 2426576,
   "checked": 2622572,
-  "successes": 1284774,
-  "failures": 3127264,
+  "successes": 1285038,
+  "failures": 3127348,
   "protocols": {
     "http": 697532,
     "https": 684977,
@@ -17,23 +17,23 @@
   },
   "alive_protocols": {
     "http": 144,
-    "https": 17931,
+    "https": 17932,
     "socks4": 251,
     "socks5": 200
   },
-  "avg_latency_ms": 2718,
-  "fresh_alive": 5549,
+  "avg_latency_ms": 2691,
+  "fresh_alive": 5818,
   "gold_protocols": {
-    "http": 50,
-    "https": 983,
-    "socks4": 64,
-    "socks5": 96
+    "http": 48,
+    "https": 960,
+    "socks4": 60,
+    "socks5": 92
   },
-  "validation_attempts": 4411921,
-  "queue": 10428,
-  "urgent_queue": 3169,
-  "discovery_queue": 7259,
-  "confirming": 0,
+  "validation_attempts": 4412265,
+  "queue": 10084,
+  "urgent_queue": 2904,
+  "discovery_queue": 7180,
+  "confirming": 1,
   "transient_recoveries": 83483,
   "confirmed_losses": 110864,
   "in_flight": 120,
@@ -48,7 +48,7 @@
   "source_errors": 17,
   "sources_due": 146,
   "last_harvest": "2026-12-11T13:17:55Z",
-  "last_export": "2026-12-11T13:26:07Z",
+  "last_export": "2026-12-11T13:26:40Z",
   "last_git_push": "0001-01-01T00:00:00Z",
   "last_archive": "2026-12-11T07:39:44Z",
   "last_cycle_end": "0001-01-01T00:00:00Z",
@@ -58,23 +58,23 @@
   "survival_quality": [
     {
       "minutes": 5,
-      "samples": 2192379,
+      "samples": 2192380,
       "mature": true,
-      "survived": 1169509,
+      "survived": 1169510,
       "rate_pct": 53.3
     },
     {
       "minutes": 15,
-      "samples": 2192379,
+      "samples": 2192380,
       "mature": true,
-      "survived": 1169475,
+      "survived": 1169476,
       "rate_pct": 53.3
     },
     {
       "minutes": 60,
-      "samples": 2191948,
+      "samples": 2191950,
       "mature": true,
-      "survived": 372272,
+      "survived": 372274,
       "rate_pct": 17
     }
   ],
@@ -5378,9 +5378,9 @@
       "novel_alive": 16667,
       "novel_survived_15m": 32638,
       "verified_yield_pct": 77.5697408914921,
-      "known_alive": 17621,
+      "known_alive": 17622,
       "fetches": 475,
-      "yield_pct": 27.981833484191636,
+      "yield_pct": 27.98342146634272,
       "duration_ms": 295,
       "refresh_seconds": 600,
       "next_fetch": "2026-12-11T13:27:58.011450048Z"
