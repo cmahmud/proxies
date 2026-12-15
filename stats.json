@@ -1,14 +1,14 @@
 {
   "total": 2692155,
-  "alive": 3376,
+  "alive": 3378,
   "gold": 1169,
   "ever_alive": 210986,
   "ever_gold": 24602,
-  "dead_now": 2688779,
+  "dead_now": 2688777,
   "never_alive": 2481169,
   "checked": 2691991,
-  "successes": 2898687,
-  "failures": 5894783,
+  "successes": 2898688,
+  "failures": 5894957,
   "protocols": {
     "http": 725489,
     "https": 699425,
@@ -17,24 +17,24 @@
   },
   "alive_protocols": {
     "http": 315,
-    "https": 2468,
+    "https": 2470,
     "socks4": 366,
     "socks5": 227
   },
-  "avg_latency_ms": 2425,
-  "fresh_alive": 2914,
+  "avg_latency_ms": 2409,
+  "fresh_alive": 2927,
   "gold_protocols": {
     "http": 137,
     "https": 698,
     "socks4": 168,
     "socks5": 166
   },
-  "validation_attempts": 8793335,
-  "queue": 6963,
+  "validation_attempts": 8793525,
+  "queue": 6788,
   "urgent_queue": 0,
-  "discovery_queue": 6963,
-  "confirming": 15,
-  "transient_recoveries": 274059,
+  "discovery_queue": 6788,
+  "confirming": 0,
+  "transient_recoveries": 274074,
   "confirmed_losses": 254591,
   "in_flight": 120,
   "workers": 120,
@@ -58,23 +58,23 @@
   "survival_quality": [
     {
       "minutes": 5,
-      "samples": 2320829,
+      "samples": 2320830,
       "mature": true,
-      "survived": 1256560,
+      "survived": 1256561,
       "rate_pct": 54.1
     },
     {
       "minutes": 15,
-      "samples": 2320829,
+      "samples": 2320830,
       "mature": true,
-      "survived": 1256526,
+      "survived": 1256527,
       "rate_pct": 54.1
     },
     {
       "minutes": 60,
-      "samples": 2320221,
+      "samples": 2320227,
       "mature": true,
-      "survived": 419219,
+      "survived": 419225,
       "rate_pct": 18.1
     }
   ],
@@ -5386,12 +5386,12 @@
       "new_candidates": 26,
       "novel_seen": 61127,
       "novel_confirmed": 49058,
-      "novel_alive": 1340,
+      "novel_alive": 1342,
       "novel_survived_15m": 43158,
       "verified_yield_pct": 80.25586074893255,
-      "known_alive": 2114,
+      "known_alive": 2116,
       "fetches": 901,
-      "yield_pct": 2.84051973180334,
+      "yield_pct": 2.843207073082246,
       "duration_ms": 171,
       "refresh_seconds": 600,
       "next_fetch": "2026-12-15T23:57:56.148136783Z"
