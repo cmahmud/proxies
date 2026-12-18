@@ -7,8 +7,8 @@
   "dead_now": 2729694,
   "never_alive": 2513852,
   "checked": 2731871,
-  "successes": 3609476,
-  "failures": 7430707,
+  "successes": 3609478,
+  "failures": 7430720,
   "protocols": {
     "http": 738463,
     "https": 707816,
@@ -21,7 +21,7 @@
     "socks4": 380,
     "socks5": 257
   },
-  "avg_latency_ms": 2456,
+  "avg_latency_ms": 2454,
   "fresh_alive": 2481,
   "gold_protocols": {
     "http": 91,
@@ -29,12 +29,12 @@
     "socks4": 173,
     "socks5": 155
   },
-  "validation_attempts": 11040026,
-  "queue": 7390,
-  "urgent_queue": 14,
+  "validation_attempts": 11040196,
+  "queue": 7388,
+  "urgent_queue": 12,
   "discovery_queue": 7376,
-  "confirming": 28,
-  "transient_recoveries": 368020,
+  "confirming": 0,
+  "transient_recoveries": 368039,
   "confirmed_losses": 346232,
   "in_flight": 120,
   "workers": 120,
