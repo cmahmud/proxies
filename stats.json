@@ -1,14 +1,14 @@
 {
   "total": 2739038,
-  "alive": 3012,
+  "alive": 3013,
   "gold": 984,
   "ever_alive": 219636,
   "ever_gold": 26650,
-  "dead_now": 2736026,
+  "dead_now": 2736025,
   "never_alive": 2519402,
   "checked": 2738881,
-  "successes": 3714096,
-  "failures": 7616421,
+  "successes": 3714108,
+  "failures": 7616543,
   "protocols": {
     "http": 740587,
     "https": 709214,
@@ -17,24 +17,24 @@
   },
   "alive_protocols": {
     "http": 483,
-    "https": 1779,
+    "https": 1780,
     "socks4": 482,
     "socks5": 268
   },
-  "avg_latency_ms": 2392,
-  "fresh_alive": 2534,
+  "avg_latency_ms": 2393,
+  "fresh_alive": 2190,
   "gold_protocols": {
     "http": 110,
     "https": 586,
     "socks4": 147,
     "socks5": 141
   },
-  "validation_attempts": 11330442,
-  "queue": 6724,
-  "urgent_queue": 22,
+  "validation_attempts": 11330650,
+  "queue": 6723,
+  "urgent_queue": 21,
   "discovery_queue": 6702,
-  "confirming": 71,
-  "transient_recoveries": 380396,
+  "confirming": 0,
+  "transient_recoveries": 380422,
   "confirmed_losses": 360508,
   "in_flight": 120,
   "workers": 120,
@@ -58,16 +58,16 @@
   "survival_quality": [
     {
       "minutes": 5,
-      "samples": 2426224,
+      "samples": 2426225,
       "mature": true,
-      "survived": 1327944,
+      "survived": 1327945,
       "rate_pct": 54.7
     },
     {
       "minutes": 15,
-      "samples": 2426224,
+      "samples": 2426225,
       "mature": true,
-      "survived": 1327907,
+      "survived": 1327908,
       "rate_pct": 54.7
     },
     {
@@ -5392,12 +5392,12 @@
       "new_candidates": 22,
       "novel_seen": 67712,
       "novel_confirmed": 54680,
-      "novel_alive": 925,
+      "novel_alive": 926,
       "novel_survived_15m": 48785,
       "verified_yield_pct": 80.75378071833649,
-      "known_alive": 1558,
+      "known_alive": 1559,
       "fetches": 1189,
-      "yield_pct": 1.920469393289451,
+      "yield_pct": 1.9217020437344379,
       "duration_ms": 573,
       "refresh_seconds": 600,
       "next_fetch": "2026-12-19T01:12:57.568180959Z"
