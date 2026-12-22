@@ -7,8 +7,8 @@
   "dead_now": 2800195,
   "never_alive": 2577257,
   "checked": 2802596,
-  "successes": 55288,
-  "failures": 100024,
+  "successes": 55292,
+  "failures": 100042,
   "protocols": {
     "http": 759665,
     "https": 722364,
@@ -22,19 +22,19 @@
     "socks5": 239
   },
   "avg_latency_ms": 1731,
-  "fresh_alive": 2853,
+  "fresh_alive": 2855,
   "gold_protocols": {
     "http": 278,
     "https": 605,
     "socks4": 155,
     "socks5": 146
   },
-  "validation_attempts": 155150,
-  "queue": 7451,
-  "urgent_queue": 63,
-  "discovery_queue": 7388,
-  "confirming": 25,
-  "transient_recoveries": 3016,
+  "validation_attempts": 155333,
+  "queue": 7448,
+  "urgent_queue": 61,
+  "discovery_queue": 7387,
+  "confirming": 0,
+  "transient_recoveries": 3036,
   "confirmed_losses": 4946,
   "in_flight": 120,
   "workers": 120,
@@ -48,7 +48,7 @@
   "source_errors": 21,
   "sources_due": 115,
   "last_harvest": "2026-12-22T13:03:14Z",
-  "last_export": "2026-12-22T13:03:47Z",
+  "last_export": "2026-12-22T13:04:49Z",
   "last_git_push": "0001-01-01T00:00:00Z",
   "last_archive": "2026-12-22T07:18:56Z",
   "last_cycle_end": "0001-01-01T00:00:00Z",
@@ -58,16 +58,16 @@
   "survival_quality": [
     {
       "minutes": 5,
-      "samples": 2524535,
+      "samples": 2524537,
       "mature": true,
-      "survived": 1384196,
+      "survived": 1384198,
       "rate_pct": 54.8
     },
     {
       "minutes": 15,
-      "samples": 2524535,
+      "samples": 2524537,
       "mature": true,
-      "survived": 1384155,
+      "survived": 1384157,
       "rate_pct": 54.8
     },
     {
@@ -5386,7 +5386,7 @@
       "novel_seen": 73716,
       "novel_confirmed": 58213,
       "novel_alive": 1226,
-      "novel_survived_15m": 51990,
+      "novel_survived_15m": 51991,
       "verified_yield_pct": 78.96928753594878,
       "known_alive": 1665,
       "fetches": 20,
